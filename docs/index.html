@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bot de Citas para Negocio Local — Demo interactiva</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">BC</span>
+        <div>
+          <h1 id="titulo-app">Bot de Citas — Barbería Ejemplo</h1>
+          <p id="subtitulo-app">Simulación interactiva del flujo de Telegram y la agenda del dueño</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" id="btn-lang-es" class="lang-btn active" aria-pressed="true">ES</button>
+          <button type="button" id="btn-lang-en" class="lang-btn" aria-pressed="false">EN</button>
+        </div>
+        <a
+          id="link-repo"
+          class="repo-link"
+          href="https://github.com/Gaap72/bot-citas-negocio"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Ver código en GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="notice-bar" role="note">
+    <div class="notice-inner">
+      <span class="notice-pill" id="aviso-etiqueta">SIMULACIÓN</span>
+      <p id="aviso-texto">
+        Esta página es una simulación local en tu navegador usando las mismas reglas de horarios y datos de ejemplo que el bot en Python. El bot real funciona en Telegram y requiere un token propio generado con @BotFather.
+      </p>
+    </div>
+  </div>
+
+  <main class="layout">
+    <section class="panel chat-panel" aria-labelledby="chat-heading">
+      <div class="chat-header">
+        <div class="chat-avatar" aria-hidden="true">BE</div>
+        <div class="chat-meta">
+          <h2 id="chat-heading">Barbería Ejemplo · Bot</h2>
+          <p id="chat-status">bot de citas · UTC-06:00</p>
+        </div>
+        <button type="button" id="btn-reiniciar" class="btn-ghost">Reiniciar /start</button>
+      </div>
+
+      <div id="chat-mensajes" class="chat-mensajes" aria-live="polite" aria-relevant="additions"></div>
+
+      <form id="chat-form" class="chat-input-bar" autocomplete="off">
+        <label for="chat-input" class="sr-only" id="label-chat-input">Escribir comando</label>
+        <input
+          id="chat-input"
+          type="text"
+          placeholder="Escribe /start o usa los botones..."
+        >
+        <button type="submit" id="btn-enviar" class="btn-primary">Enviar</button>
+      </form>
+    </section>
+
+    <aside class="panel owner-panel" aria-labelledby="owner-heading">
+      <div class="owner-header">
+        <div>
+          <h2 id="owner-heading">Vista del dueño</h2>
+          <p id="owner-subtitle">Lo que el propietario consulta y recibe en Telegram</p>
+        </div>
+        <span id="reloj-simulado" class="clock-chip"></span>
+      </div>
+
+      <div class="owner-section">
+        <div class="section-row">
+          <h3 id="agenda-titulo">Agenda del día</h3>
+          <div class="day-controls">
+            <label for="selector-dia" class="sr-only" id="label-selector-dia">Seleccionar día</label>
+            <select id="selector-dia" class="select-day"></select>
+          </div>
+        </div>
+
+        <div id="owner-agenda" class="agenda-lista" aria-live="polite"></div>
+
+        <div class="owner-quick-actions">
+          <button type="button" id="btn-bloquear-ejemplo" class="btn-secondary">
+            Bloquear 12:00–13:00 (este día)
+          </button>
+          <button type="button" id="btn-limpiar-bloqueos" class="btn-ghost-sm">
+            Quitar bloqueos del día
+          </button>
+        </div>
+      </div>
+
+      <div class="owner-section">
+        <div class="section-row">
+          <h3 id="avisos-titulo">Avisos al dueño (ADMIN_CHAT_ID)</h3>
+          <span id="contador-avisos" class="count-badge">0</span>
+        </div>
+        <div id="owner-avisos" class="avisos-lista" aria-live="polite"></div>
+      </div>
+
+      <div class="owner-section rules-box">
+        <h3 id="reglas-titulo">Reglas activas (negocio.ejemplo.json)</h3>
+        <ul id="reglas-lista" class="reglas-lista"></ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <p id="footer-texto">
+      Proyecto de portafolio de código abierto (MIT) · Sin dependencias externas · Python 3.11+ y SQLite.
+    </p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

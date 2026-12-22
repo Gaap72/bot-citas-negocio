@@ -1,0 +1,71 @@
+{
+  "nombre": "Barbería Ejemplo",
+  "direccion": "Av. Principal s/n, Col. Centro, Mérida, Yucatán",
+  "desfase_utc": "-06:00",
+  "horario": {
+    "lunes": [
+      { "inicio": "10:00", "fin": "14:00" },
+      { "inicio": "16:00", "fin": "20:00" }
+    ],
+    "martes": [
+      { "inicio": "10:00", "fin": "14:00" },
+      { "inicio": "16:00", "fin": "20:00" }
+    ],
+    "miercoles": [
+      { "inicio": "10:00", "fin": "14:00" },
+      { "inicio": "16:00", "fin": "20:00" }
+    ],
+    "jueves": [
+      { "inicio": "10:00", "fin": "14:00" },
+      { "inicio": "16:00", "fin": "20:00" }
+    ],
+    "viernes": [
+      { "inicio": "10:00", "fin": "14:00" },
+      { "inicio": "16:00", "fin": "20:00" }
+    ],
+    "sabado": [
+      { "inicio": "09:00", "fin": "15:00" }
+    ],
+    "domingo": []
+  },
+  "festivos": [
+    "2026-01-01",
+    "2026-05-01",
+    "2026-09-16",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-05-01",
+    "2027-09-16",
+    "2027-12-25"
+  ],
+  "servicios": [
+    {
+      "id": "corte",
+      "nombre": "Corte clásico",
+      "duracion_min": 30,
+      "precio_mxn": 180
+    },
+    {
+      "id": "barba",
+      "nombre": "Arreglo de barba",
+      "duracion_min": 30,
+      "precio_mxn": 130
+    },
+    {
+      "id": "combo",
+      "nombre": "Corte y barba",
+      "duracion_min": 45,
+      "precio_mxn": 280
+    },
+    {
+      "id": "infantil",
+      "nombre": "Corte infantil",
+      "duracion_min": 30,
+      "precio_mxn": 140
+    }
+  ],
+  "intervalo_huecos_min": 30,
+  "antelacion_minima_min": 60,
+  "dias_maximos_adelante": 14,
+  "horas_minimas_cancelacion": 3
+}

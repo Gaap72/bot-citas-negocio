@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bot-citas-negocio"
+version = "0.1.0"
+description = "Bot de Telegram para agendar, consultar y cancelar citas en un negocio local, sin dependencias externas."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+  { name = "Genaro Aurelio Antonio Pacheco" }
+]
+keywords = ["telegram", "bot", "citas", "agenda", "sqlite", "negocio-local"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.6",
+]
+
+[project.scripts]
+bot-citas = "citas.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Gaap72/bot-citas-negocio"
+Repository = "https://github.com/Gaap72/bot-citas-negocio"
+Issues = "https://github.com/Gaap72/bot-citas-negocio/issues"
+Demo = "https://gaap72.github.io/bot-citas-negocio/"
+
+[tool.setuptools.packages.find]
+include = ["citas*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = []

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Genaro Aurelio Antonio Pacheco (Gaap72)
+# SPDX-License-Identifier: MIT
+# https://github.com/Gaap72/bot-citas-negocio · gaap72-fp-90fb175938
 """Lógica pura de agenda, cálculo de huecos libres y reglas de cancelación."""
 
 from __future__ import annotations

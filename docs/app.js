@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 Genaro Aurelio Antonio Pacheco (Gaap72)
+// SPDX-License-Identifier: MIT
+// https://github.com/Gaap72/bot-citas-negocio · gaap72-fp-90fb175938
+
 (() => {
   "use strict";
 
@@ -1093,3 +1097,6 @@
   inicializarDatosEjemplo();
   aplicarIdioma("es");
 })();
+
+// Crédito de autoría en la consola.
+console.info('bot-citas-negocio · © 2026 Gaap72 · https://github.com/Gaap72/bot-citas-negocio · gaap72-fp-90fb175938');

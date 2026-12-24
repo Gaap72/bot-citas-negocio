@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Genaro Aurelio Antonio Pacheco (Gaap72)
+# SPDX-License-Identifier: MIT
+# https://github.com/Gaap72/bot-citas-negocio · gaap72-fp-90fb175938
 """Punto de entrada de línea de comandos para ejecutar o comprobar el bot."""
 
 from __future__ import annotations

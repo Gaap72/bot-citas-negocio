@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Genaro Aurelio Antonio Pacheco (Gaap72)
+# SPDX-License-Identifier: MIT
+# https://github.com/Gaap72/bot-citas-negocio · gaap72-fp-90fb175938
 """Envío automático de recordatorios 24 h y 2 h antes de cada cita."""
 
 from __future__ import annotations

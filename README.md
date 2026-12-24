@@ -215,6 +215,12 @@ Cobertura incluida en `tests/`:
 - **Desfase UTC fijo:** usa `datetime.timezone` con un desfase fijo (ideal para regiones sin horario de verano como Yucatán y el centro de México). En zonas con cambio de horario estacional habría que actualizar el desfase manualmente o adaptar la configuración.
 - **Long polling en un solo proceso:** adecuado para el volumen habitual de un negocio local; no está pensado para despliegue horizontal en múltiples réplicas simultáneas.
 
+## Uso y atribución
+
+Puedes usar este código bajo la licencia MIT, también en proyectos comerciales. La condición es conservar el aviso de copyright y el texto de la licencia. Si te sirve, se agradece una mención con enlace a [este repositorio](https://github.com/Gaap72/bot-citas-negocio).
+
+Los archivos llevan un encabezado de autoría y un identificador de origen (`gaap72-fp-90fb175938`) que solo sirve para reconocer copias: es texto fijo y no recopila ni envía datos. Más en [NOTICE](NOTICE) y [CITATION.cff](CITATION.cff).
+
 ---
 
 ## English
@@ -357,3 +363,9 @@ python -m citas --comprobar
 ### License
 
 MIT License — see [`LICENSE`](LICENSE).
+
+### Use and attribution
+
+You may use this code under the MIT License, including in commercial projects, as long as you keep the copyright notice and the license text. If you find it useful, a mention linking to [this repository](https://github.com/Gaap72/bot-citas-negocio) is appreciated.
+
+Files carry an authorship header and an origin identifier (`gaap72-fp-90fb175938`) whose only purpose is to recognize copies: it is fixed text and neither collects nor sends data. See [NOTICE](NOTICE) and [CITATION.cff](CITATION.cff).
